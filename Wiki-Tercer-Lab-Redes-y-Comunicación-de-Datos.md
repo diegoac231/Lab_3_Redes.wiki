@@ -199,6 +199,42 @@ Y terminar con el "telnet 128.14.12.1" en todos los pcs.
 ## Conclusiones 
 Por medio de esta practica, logrando un funcionamiento esperado pudimos reforzar y poner en practica lo visto en clase acerca del subneteo. Adicionalmente, aparte de realizar los calculos para las subredes, se reforzo las configuraciones de los switches para su correcto funcionamiento y tener una aproximación acertada a una situación que nosotros como ingenieros podemos llegar a enfrenter en la vida profesional.
 
+## Actas de Reunión
+
+Fecha y hora de inicio de sesión: sábado 29 de abril 1:30 pm
+
+### Asistentes: 
+
+* Valentina Rodriguez 
+* Diego Andrés Ávila
+* Felipe Alejandro Mendoza
+
+### Tema para abordar: 
+
+División de tareas y roles para la actividad.
+
+### Desarrollo: 
+
+1.	Valentina Rodriguez: cableado estructurado.
+2.	Diego Andrés Ávila: configuración de dispositivos.
+3.	Felipe Alejandro Mendoza: creación de redes y Subneteo.
+
+Fecha y hora de inicio de sesión: jueves 4 de mayo 8:00 pm
+
+### Asistentes: 
+
+* Valentina Rodriguez 
+* Diego Andrés Ávila
+* Felipe Alejandro Mendoza
+
+### Tema para abordar: 
+
+Revisión del trabajo y verificar que todo estuviera completo.
+
+### Desarrollo: 
+
+En esta reunión revisamos nuestro trabajo en conjunto, explicando con detalles el trabajo que cada miembro realizo. Al tener esto listo terminamos en conjunto la documentación requerida para el GitHub y pulir los entregables.
+
 ## Referencias
 * Jimmy flores. (2021, December 10). 3 SWITCH Y 1 ROUTER CREACIÓN DE 3 VLAN - TRONCAL [Video]. YouTube. https://www.youtube.com/watch?v=9NXdnr_n0Qc
 * Eliezer De León. (2017, May 29). SUBNETEO VLSM (Capítulo IV) [Subneteo Clase B | 18,874 Hosts | Enlaces]. [Video]. YouTube. https://www.youtube.com/watch?v=uqVS_68-iwg
