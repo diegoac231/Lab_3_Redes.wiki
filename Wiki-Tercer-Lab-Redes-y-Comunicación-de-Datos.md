@@ -118,8 +118,10 @@ Finalmente se hizo la configuración telnet con los siguientes comandos en el ro
 
 Y terminar con el "telnet 128.14.12.1" en todos los pcs.
 
+![image](https://user-images.githubusercontent.com/125577841/236716503-be0b2633-19c6-4462-b69b-859b79575ad7.png)
+
 ## Conclusiones 
-Por medio de esta practica, logrando un funcionamiento esperado pudimos reforzar y poner en practica lo visto en clase acerca del subneteo. Adicionalmente, aparte de realizar los calculos para las subredes, se reforzo las configuraciones de los switches para su correcto funcionamiento y tener una aproximación acertada a nosotros como ingenieros a enfrenter en la vida profesional.
+Por medio de esta practica, logrando un funcionamiento esperado pudimos reforzar y poner en practica lo visto en clase acerca del subneteo. Adicionalmente, aparte de realizar los calculos para las subredes, se reforzo las configuraciones de los switches para su correcto funcionamiento y tener una aproximación acertada a una situación que nosotros como ingenieros podemos llegar a enfrenter en la vida profesional.
 
 ## Referencias
 * Jimmy flores. (2021, December 10). 3 SWITCH Y 1 ROUTER CREACIÓN DE 3 VLAN - TRONCAL [Video]. YouTube. https://www.youtube.com/watch?v=9NXdnr_n0Qc
