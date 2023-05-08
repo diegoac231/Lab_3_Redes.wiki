@@ -116,8 +116,6 @@ Finalmente se hizo la configuración telnet con los siguientes comandos en el ro
 
 Y terminar con el "telnet 128.14.12.1" en todos los pcs.
 
-![image](https://user-images.githubusercontent.com/125577841/236713403-705becff-c9c1-4487-89ae-365867dfc9e6.png)
-
 ## Conclusiones 
 Por medio de esta practica, logrando un funcionamiento esperado pudimos reforzar y poner en practica lo visto en clase acerca del subneteo. Adicionalmente, aparte de realizar los calculos para las subredes, se reforzo las configuraciones de los switches para su correcto funcionamiento y tener una aproximación acertada a nosotros como ingenieros a enfrenter en la vida profesional.
 
