@@ -107,6 +107,80 @@ Y en el router:
 
 ![image](https://user-images.githubusercontent.com/125577841/236715429-010ad997-13d2-400d-b64c-18e6972f43ee.png)
 
+
+Para verificar conectividad entre las PCs de pertenecientes a la misma VLAN, se realiza ping desde la PC_0 a la PC_4, como este obtiene respuesta, significa que si tienen conectividad. 
+
+<img width="1387" alt="Screenshot 2023-05-07 at 9 19 32 PM" src="https://user-images.githubusercontent.com/78186138/236720855-3bc4713e-01b1-4f99-93dd-af23f04d3d7e.png">
+
+
+Los PCs tienen conectividad con su puerta de enlace, la cual es las interVLANs del router, y esto se puede comprobar haciéndole ping a su puerta de enlace, y como se ve en la figura, si tiene. 
+
+<img width="1176" alt="Screenshot 2023-05-07 at 9 20 12 PM" src="https://user-images.githubusercontent.com/78186138/236721055-e53f22bd-0b45-49b1-b165-35b3718d282c.png">
+
+Si existe conectividad entre PCs con diferente VLAN gracias al InterVLAN del router, pues este permite esta conexión ya que los switches no los pueden conectar entre diferentes VLAN y se puede ver en la siguiente imagen. (PC_0 a PC_5) 
+
+<img width="1245" alt="Screenshot 2023-05-07 at 9 21 34 PM" src="https://user-images.githubusercontent.com/78186138/236721091-f4903638-594f-4734-b06f-034a4c0825a6.png">
+
+Primero realizaremos ping a el Gateway de PC_0 
+Como se ve en las imágenes, el paquete pasa por los switches y llega al router, en donde este responde ya que es su puerta de enlace, y con el chulo verde del paquete final, sabemos que tienen conexión. 
+
+<img width="1103" alt="Screenshot 2023-05-07 at 9 24 12 PM" src="https://user-images.githubusercontent.com/78186138/236721169-754abd85-ed88-450c-8e39-a91576c9b439.png">
+.
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 21 PM" src="https://user-images.githubusercontent.com/78186138/236721201-81e5b363-3ae5-45fe-b2a5-20d8a51f99e3.png">
+.
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 28 PM" src="https://user-images.githubusercontent.com/78186138/236721211-d18b389b-83f5-4d84-b464-65718da5995c.png">
+.
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 33 PM" src="https://user-images.githubusercontent.com/78186138/236721226-ec44ffa0-9e49-4125-89e9-1c050396937f.png">
+.
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 38 PM" src="https://user-images.githubusercontent.com/78186138/236721231-b8f59b51-e601-415b-a906-bbc3187e975a.png">
+.
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 33 PM" src="https://user-images.githubusercontent.com/78186138/236721313-d9ec64c2-ea74-4dcb-b3e0-4952dc6a7996.png">
+.
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 28 PM" src="https://user-images.githubusercontent.com/78186138/236721328-5809e11c-5a3f-4981-99ac-e03ce78eeb3b.png">
+.
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 21 PM" src="https://user-images.githubusercontent.com/78186138/236721334-83d3c0e5-c167-45c4-88fd-051997982c08.png">
+
+![Image 7-05-23 at 9 25 PM](https://user-images.githubusercontent.com/78186138/236722631-6626b7d3-c3c6-4b87-a595-14907ba35cf5.jpg)
+
+
+Ahora el ping entre dos computadores de misma VLAN (PC_1 y PC_5) 
+
+Como se puede ver en las imágenes, el paquete pasa del primer PC, por los switches, hasta el PC_5, luego este devuelve el paquete por la misma ruta hasta llegar a la fuente y confirmar conexión. 
+
+<img width="1103" alt="Screenshot 2023-05-07 at 9 24 12 PM" src="https://user-images.githubusercontent.com/78186138/236722153-f865189b-00a5-4989-85f4-bc59a7db478b.png">
+
+<img width="800" alt="Screenshot 2023-05-07 at 9 22 56 PM" src="https://user-images.githubusercontent.com/78186138/236721419-7446ed3b-f016-48f3-bd79-adc43a686517.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 23 10 PM" src="https://user-images.githubusercontent.com/78186138/236721429-58a316ed-a44a-4506-baa5-f83fda12f442.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 23 30 PM" src="https://user-images.githubusercontent.com/78186138/236721435-04ce75f6-66d0-42cb-bac7-dd1192ae375d.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 22 56 PM" src="https://user-images.githubusercontent.com/78186138/236721496-6b20b6e7-b27a-4fce-ba80-4e2179faf735.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 22 42 PM" src="https://user-images.githubusercontent.com/78186138/236721507-d99e2c12-f8eb-43cd-b789-5c5b16879927.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 23 30 PM" src="https://user-images.githubusercontent.com/78186138/236721518-4cfb623f-42af-4705-89c1-1242a3d173fd.png">
+
+
+Finalmente, el ping entre computadores con diferente VLAN (PC_0 y PC_5). 
+Como se puede ver en las imágenes, el paquete pasa del primer PC, por los switches, hasta llegar a el router, pues este al tener las InterVLAN dirige el paquete al PC de destino y después de pasar otra vez por los switches, llega a su destino en donde es este devuelve el paquete por la misma ruta hasta llegar a la fuente y confirmar conexión.
+
+<img width="1142" alt="Screenshot 2023-05-07 at 9 25 39 PM" src="https://user-images.githubusercontent.com/78186138/236721552-cb229efc-7b4e-4b1f-99c8-e7bffecbaa5d.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 21 PM" src="https://user-images.githubusercontent.com/78186138/236721572-c8d52781-05d9-4e98-96eb-8fe305bc62c8.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 28 PM" src="https://user-images.githubusercontent.com/78186138/236721583-8541cbd3-428c-447d-8fda-47a994530e71.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 33 PM" src="https://user-images.githubusercontent.com/78186138/236721595-518b8284-3c5e-4b4e-b1ea-dd6e797f3f89.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 38 PM" src="https://user-images.githubusercontent.com/78186138/236721613-d5660487-d671-46ae-8781-55ab29d71167.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 33 PM" src="https://user-images.githubusercontent.com/78186138/236721627-643d20cd-a90e-4ce0-ad5c-78b852e43316.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 28 PM" src="https://user-images.githubusercontent.com/78186138/236721631-65a313c1-efce-46b8-aa7f-7809f16b100c.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 26 13 PM" src="https://user-images.githubusercontent.com/78186138/236721639-b57cbcd6-b1c2-4f25-ac76-3996f5687168.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 28 PM" src="https://user-images.githubusercontent.com/78186138/236721650-5b85b04a-c298-4353-bcff-c3133e557a7c.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 33 PM" src="https://user-images.githubusercontent.com/78186138/236721657-1721e0ce-9de2-4b42-a5a4-44aae18ec414.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 38 PM" src="https://user-images.githubusercontent.com/78186138/236721665-80512967-6064-42f0-90b3-aa6cc42cf685.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 33 PM" src="https://user-images.githubusercontent.com/78186138/236721672-bd41ed95-00d4-4d72-9074-50e4c796eafc.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 28 PM" src="https://user-images.githubusercontent.com/78186138/236721684-bf422383-08c9-4350-85f2-7b89762975a9.png">
+<img width="800" alt="Screenshot 2023-05-07 at 9 24 21 PM" src="https://user-images.githubusercontent.com/78186138/236721702-73fcfe20-c4e6-4982-bf02-04312faa76a4.png">
+
+![Image 7-05-23 at 9 25 PM](https://user-images.githubusercontent.com/78186138/236722605-0878a44e-691f-4c45-a740-f6d6ac695a95.jpg)
+
+
+
+
+
 Finalmente se hizo la configuración telnet con los siguientes comandos en el router:
 * enable
 * configure terminal
@@ -114,7 +188,6 @@ Finalmente se hizo la configuración telnet con los siguientes comandos en el ro
 * password cisco
 * login
 * exit
-
 
 Y terminar con el "telnet 128.14.12.1" en todos los pcs.
 
