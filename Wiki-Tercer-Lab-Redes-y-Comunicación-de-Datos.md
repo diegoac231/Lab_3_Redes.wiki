@@ -25,3 +25,99 @@ Con las mascaras de subred definidas, para establer la suma de las redes. Teniam
 ![image](https://user-images.githubusercontent.com/125577841/236709329-3c001a33-037d-4395-a20f-c3178f0be9c9.png)
 
 Posteriormente, ya en el software de cisco se establecieron las debidas configuraciones como en los laboratorios anteriores y se asignaron las IPs.
+Para configurar las vlans:  
+* vlan 35
+* name vlan35
+* exit
+* vlan 20
+* name vlan20
+* exit
+* vlan 40
+* name vlan40
+* exit
+* vlan 55
+* name vlan55
+* exit
+
+* interface range fa0/2-6
+* switchport mode trunk
+* switchport access vlan 99
+* exit
+
+
+* interface range fa0/7-10
+* switchport mode access
+* switchport access vlan 35
+* exit
+
+* interface range fa0/11-15
+* switchport mode access
+* switchport access vlan 20
+* exit
+
+* interface range fa0/16-20
+* switchport mode access
+* switchport access vlan 40
+* exit
+
+* interface range fa0/21-24
+* switchport mode access
+* switchport access vlan 55
+* exit
+
+
+* interface range fa0/2-6
+* switchport mode trunk
+* exit
+
+* do show vlan
+
+Y en el router:
+* interface fa0/1.20
+* encapsulation dot1q 20
+* ip ad 128.14.0.1 255.255.252.0
+* no shutdown
+* exit
+
+* interface fa0/1.35
+* encapsulation dot1q 35
+* ip ad 128.14.4.1 255.255.252.0
+* no shutdown
+* exit
+
+* interface fa0/1.40
+* encapsulation dot1q 40
+* ip ad 128.14.8.1 255.255.252.0
+* no shutdown
+* exit
+
+* interface fa0/1.55
+* encapsulation dot1q 55
+* ip ad 128.14.12.1 255.255.255.0
+* no shutdown
+* exit
+
+* interface fa0/1
+* no shutdown
+
+Finalmente se hizo la configuración telnet con los siguientes comandos en el router:
+* enable
+* configure terminal
+* line vty 0 11
+* password cisco
+* login
+* exit
+
+Y terminar con el "telnet 128.14.12.1" en todos los pcs.
+
+
+## Conclusiones 
+Por medio de esta practica, logrando un funcionamiento esperado pudimos reforzar y poner en practica lo visto en clase acerca del subneteo. Adicionalmente, aparte de realizar los calculos para las subredes, se reforzo las configuraciones de los switches para su correcto funcionamiento y tener una aproximación acertada a nosotros como ingenieros a enfrenter en la vida profesional.
+
+## Referencias
+* Jimmy flores. (2021, December 10). 3 SWITCH Y 1 ROUTER CREACIÓN DE 3 VLAN - TRONCAL [Video]. YouTube. https://www.youtube.com/watch?v=9NXdnr_n0Qc
+* Eliezer De León. (2017, May 29). SUBNETEO VLSM (Capítulo IV) [Subneteo Clase B | 18,874 Hosts | Enlaces]. [Video]. YouTube. https://www.youtube.com/watch?v=uqVS_68-iwg
+* Configuración de troncal de conexión para puertas de enlace de VoIP. (2022, March 12). Cisco. https://www.cisco.com/c/es_mx/support/docs/voice/h323/12432-trunk-config.html
+* Juan M. Aranda. Cisco Switch - Basic configuration. Slides. Disponible en OneNote.
+* Jeremy D. Cioara. Subnetting Examples [En línea]. Disponible en: https://bit.ly/3v6crhZ
+* Jeremy D. MicroNugget: How to Select Subnet Sizes for VLANs [En línea]. Disponible en: https://bit.ly/3BuXHe
