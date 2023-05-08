@@ -105,6 +105,8 @@ Y en el router:
 * interface fa0/1
 * no shutdown
 
+![image](https://user-images.githubusercontent.com/125577841/236715429-010ad997-13d2-400d-b64c-18e6972f43ee.png)
+
 Finalmente se hizo la configuración telnet con los siguientes comandos en el router:
 * enable
 * configure terminal
