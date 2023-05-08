@@ -25,8 +25,8 @@ Con las mascaras de subred definidas, para establer la suma de las redes. Teniam
 ![image](https://user-images.githubusercontent.com/125577841/236709329-3c001a33-037d-4395-a20f-c3178f0be9c9.png)
 
 Posteriormente, ya en el software de cisco se establecieron las debidas configuraciones como en los laboratorios anteriores y se asignaron las IPs.
-![image](https://user-images.githubusercontent.com/125577841/236724424-cb5fd3e6-889d-4eb8-bd4b-fc74b77afcc4.png)
 
+![image](https://user-images.githubusercontent.com/125577841/236724424-cb5fd3e6-889d-4eb8-bd4b-fc74b77afcc4.png)
 ![image](https://user-images.githubusercontent.com/125577841/236723423-9a14aed1-0e25-4781-bce6-94cba5999676.png)
 ![image](https://user-images.githubusercontent.com/125577841/236723512-acd42c61-6b10-411b-95bf-f55766bcdbad.png)
 ![image](https://user-images.githubusercontent.com/125577841/236723570-37d66a64-b431-49e6-ab91-e92494f6e8b2.png)
