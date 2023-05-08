@@ -25,6 +25,9 @@ Con las mascaras de subred definidas, para establer la suma de las redes. Teniam
 ![image](https://user-images.githubusercontent.com/125577841/236709329-3c001a33-037d-4395-a20f-c3178f0be9c9.png)
 
 Posteriormente, ya en el software de cisco se establecieron las debidas configuraciones como en los laboratorios anteriores y se asignaron las IPs.
+
+![image](https://user-images.githubusercontent.com/125577841/236713225-de7e8aff-9006-45e5-a0e1-031b3cd998bc.png)
+
 Para configurar las vlans:  
 * vlan 35
 * name vlan35
@@ -72,6 +75,8 @@ Para configurar las vlans:
 
 * do show vlan
 
+![image](https://user-images.githubusercontent.com/125577841/236713313-b59f2c43-e4fc-469b-85f0-76c25ac0e69d.png)
+
 Y en el router:
 * interface fa0/1.20
 * encapsulation dot1q 20
@@ -108,8 +113,10 @@ Finalmente se hizo la configuración telnet con los siguientes comandos en el ro
 * login
 * exit
 
+
 Y terminar con el "telnet 128.14.12.1" en todos los pcs.
 
+![image](https://user-images.githubusercontent.com/125577841/236713403-705becff-c9c1-4487-89ae-365867dfc9e6.png)
 
 ## Conclusiones 
 Por medio de esta practica, logrando un funcionamiento esperado pudimos reforzar y poner en practica lo visto en clase acerca del subneteo. Adicionalmente, aparte de realizar los calculos para las subredes, se reforzo las configuraciones de los switches para su correcto funcionamiento y tener una aproximación acertada a nosotros como ingenieros a enfrenter en la vida profesional.
