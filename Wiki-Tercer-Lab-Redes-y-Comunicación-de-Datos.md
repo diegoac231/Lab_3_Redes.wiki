@@ -25,8 +25,11 @@ Con las mascaras de subred definidas, para establer la suma de las redes. Teniam
 ![image](https://user-images.githubusercontent.com/125577841/236709329-3c001a33-037d-4395-a20f-c3178f0be9c9.png)
 
 Posteriormente, ya en el software de cisco se establecieron las debidas configuraciones como en los laboratorios anteriores y se asignaron las IPs.
+![image](https://user-images.githubusercontent.com/125577841/236724424-cb5fd3e6-889d-4eb8-bd4b-fc74b77afcc4.png)
 
-![image](https://user-images.githubusercontent.com/125577841/236713225-de7e8aff-9006-45e5-a0e1-031b3cd998bc.png)
+![image](https://user-images.githubusercontent.com/125577841/236723423-9a14aed1-0e25-4781-bce6-94cba5999676.png)
+![image](https://user-images.githubusercontent.com/125577841/236723512-acd42c61-6b10-411b-95bf-f55766bcdbad.png)
+![image](https://user-images.githubusercontent.com/125577841/236723570-37d66a64-b431-49e6-ab91-e92494f6e8b2.png)
 
 Para configurar las vlans:  
 * vlan 35
@@ -107,9 +110,6 @@ Y en el router:
 
 ![image](https://user-images.githubusercontent.com/125577841/236715429-010ad997-13d2-400d-b64c-18e6972f43ee.png)
 
-Se tuvieron que crear 4 subinterfaces, pues para todas las VLAN menos la 90, que esa estaba configurada por defecto.
-
-Se debe utilizar el protocolo de encapsulamiento 802.1q o dot1q, pues es un protocolo que permite a los dispositivos de red identificar y enrutar el tráfico de red a través de diferentes redes virtuales, creando así segmentos de red más seguros y eficientes. Y el enunciado lo pedia.
 
 Para verificar conectividad entre las PCs de pertenecientes a la misma VLAN, se realiza ping desde la PC_0 a la PC_4, como este obtiene respuesta, significa que si tienen conectividad. 
 
