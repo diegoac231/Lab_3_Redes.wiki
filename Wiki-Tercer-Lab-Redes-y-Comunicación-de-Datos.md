@@ -107,6 +107,9 @@ Y en el router:
 
 ![image](https://user-images.githubusercontent.com/125577841/236715429-010ad997-13d2-400d-b64c-18e6972f43ee.png)
 
+Se tuvieron que crear 4 subinterfaces, pues para todas las VLAN menos la 90, que esa estaba configurada por defecto.
+
+Se debe utilizar el protocolo de encapsulamiento 802.1q o dot1q, pues es un protocolo que permite a los dispositivos de red identificar y enrutar el tráfico de red a través de diferentes redes virtuales, creando así segmentos de red más seguros y eficientes. Y el enunciado lo pedia.
 
 Para verificar conectividad entre las PCs de pertenecientes a la misma VLAN, se realiza ping desde la PC_0 a la PC_4, como este obtiene respuesta, significa que si tienen conectividad. 
 
